@@ -16,6 +16,8 @@ $(function () {
     modalElement.addEventListener('show.bs.modal', function (event) {
         const button = event.relatedTarget;
         const form = document.getElementById('mahasiswaForm');
+        if (!button) return;
+
         const isEdit = button && button.dataset.mode === 'edit';
 
         form.reset();

@@ -33,6 +33,4 @@
     <p class="mt-5 mb-3 text-body-secondary">&copy; <?= date('Y') ?> <?= 'Naufal Fairuzzabadi::260635006'?></p>
   </form>
 
-<?= $this->extend('layouts/dashboard') ?>
-
 <?= $this->endSection() ?>
