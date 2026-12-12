@@ -1,0 +1,120 @@
+
+:root {
+    color-scheme: dark;
+    --bg: #111827;
+    --surface: #1f2937;
+    --surface-hover: #273449;
+    --border: #374151;
+    --text: #f9fafb;
+    --muted: #9ca3af;
+}
+
+body {
+    background: var(--bg);
+    color: var(--text);
+}
+
+.main-container {
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.page-title {
+    font-weight: 700;
+    color: var(--text);
+}
+
+.text-muted {
+    color: var(--muted) !important;
+}
+
+.card,
+.modal-content {
+    background: var(--surface);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+}
+
+.table {
+    --bs-table-bg: var(--surface);
+    --bs-table-color: var(--text);
+    --bs-table-border-color: var(--border);
+    --bs-table-hover-bg: var(--surface-hover);
+    --bs-table-hover-color: var(--text);
+    color: var(--text);
+}
+
+.table thead th {
+    background: #273449;
+    color: #f9fafb;
+    white-space: nowrap;
+}
+
+.table td {
+    background: var(--surface);
+    color: var(--text);
+}
+
+.form-control {
+    background: #111827;
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.form-control:focus {
+    background: #111827;
+    color: var(--text);
+    border-color: #3b82f6;
+    box-shadow: 0 0 0 .2rem rgba(59, 130, 246, .2);
+}
+
+.form-control::placeholder {
+    color: var(--muted);
+}
+
+.form-label,
+.modal-title {
+    color: var(--text);
+}
+
+.btn-close {
+    filter: invert(1);
+}
+
+.alert {
+    border-radius: 8px;
+}
+
+.dataTables_wrapper,
+.dataTables_info,
+.dataTables_length,
+.dataTables_filter,
+.dataTables_paginate {
+    color: var(--text) !important;
+}
+
+.dataTables_wrapper select,
+.dataTables_wrapper input {
+    background: #111827;
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px;
+}
+
+.page-link {
+    background: var(--surface);
+    color: var(--text);
+    border-color: var(--border);
+}
+
+.page-link:hover {
+    background: var(--surface-hover);
+    color: white;
+}
+
+.page-item.active .page-link {
+    background: #2563eb;
+    border-color: #2563eb;
+}

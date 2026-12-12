@@ -15,7 +15,9 @@
         <li class="nav-item">
           <a class="nav-link d-flex align-items-center gap-2 <?= $uri === 'products' ? 'active' : '' ?>" href="<?= site_url('products') ?>">Products</a>
         </li>
-        <!-- Products, Customers, Reports, Integrations -->
+        <li class="nav-item">
+          <a class="nav-link d-flex align-items-center gap-2 <?= $uri === 'tablemahasiswa' ? 'active' : '' ?>" href="<?= site_url('mahasiswa') ?>">Table Mahasiswa</a>
+        </li>
       </ul>
 
       <hr class="my-3">
@@ -26,6 +28,12 @@
         </li>
         <li class="nav-item">
             <a class="nav-link d-flex align-items-center gap-2 <?= $uri === 'signin' ? 'active' : '' ?>" href="<?= site_url('signin') ?>">Sign in</a>
+        </li>
+        <li class="nav-item">
+            <form action="<?= site_url('logout') ?>" method="post" class="d-inline">
+                <?= csrf_field() ?>
+                <button type="submit" class="nav-link d-flex align-items-center gap-2">Sign out</button>
+            </form>
         </li>
       </ul>
 
